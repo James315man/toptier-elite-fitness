@@ -4,7 +4,7 @@
     left: 0;
     width: 100%;
     z-index: 1000;
-    padding: 1.5rem 0;
+    padding: 1rem 0;
     transition: all var(--transition-base);
     background: transparent;
 }
@@ -13,7 +13,7 @@
     background: rgba(10, 14, 39, 0.95);
     backdrop-filter: blur(20px);
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
-    padding: 1rem 0;
+    padding: 0.75rem 0;
 }
 
 .navbar-container {
@@ -24,25 +24,20 @@
 
 .navbar-logo {
     display: flex;
-    align-items: baseline;
-    gap: 0.5rem;
-    font-family: 'Outfit', sans-serif;
+    align-items: center;
     cursor: pointer;
+    padding: 0;
+    z-index: 1001;
+    /* Ensure logo is above other elements */
 }
 
-.logo-text {
-    font-size: 1.75rem;
-    font-weight: 900;
-    background: var(--primary-gradient);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-}
-
-.logo-accent {
-    font-size: 1rem;
-    font-weight: 600;
-    color: var(--text-secondary);
+.logo-image {
+    height: 60px;
+    /* Strictly limit height */
+    width: auto;
+    /* Maintain aspect ratio */
+    object-fit: contain;
+    display: block;
 }
 
 .navbar-menu {
@@ -93,6 +88,7 @@
     border: none;
     cursor: pointer;
     padding: 0.5rem;
+    z-index: 1001;
 }
 
 .mobile-menu-toggle span {
@@ -118,17 +114,19 @@
 @media (max-width: 968px) {
     .navbar-menu {
         position: fixed;
-        top: 80px;
+        top: 0;
         left: 0;
         width: 100%;
+        height: 100vh;
         flex-direction: column;
+        justify-content: center;
         background: rgba(10, 14, 39, 0.98);
         backdrop-filter: blur(20px);
         padding: var(--spacing-xl);
-        gap: var(--spacing-md);
-        transform: translateX(-100%);
+        gap: var(--spacing-xl);
+        transform: translateX(100%);
         transition: transform var(--transition-base);
-        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+        z-index: 1000;
     }
 
     .navbar-menu.active {
@@ -144,7 +142,7 @@
     }
 
     .nav-link {
-        font-size: 1.25rem;
+        font-size: 1.5rem;
         padding: var(--spacing-sm) 0;
     }
 }

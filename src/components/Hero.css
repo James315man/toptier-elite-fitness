@@ -152,7 +152,8 @@
 .image-wrapper {
     position: relative;
     width: 100%;
-    max-width: 400px;
+    max-width: 450px;
+    /* Increased slightly for the photo */
 }
 
 .image-glow {
@@ -171,11 +172,18 @@
 
 .image-placeholder {
     width: 100%;
-    aspect-ratio: 4/5;
+    /* Removed aspect-ratio constraint to fit the image naturally, or adjust as needed */
     border-radius: var(--radius-xl);
     overflow: hidden;
     box-shadow: var(--shadow-lg);
     border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.hero-img {
+    width: 100%;
+    height: auto;
+    display: block;
 }
 
 .hero-scroll-indicator {

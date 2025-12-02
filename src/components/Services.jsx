@@ -11,20 +11,14 @@ const Services = () => {
         {
             icon: '💪',
             title: 'Tailored Training Programs',
-            description: 'Fully customized workout plans designed specifically for your fitness level, goals, and physical capabilities.',
-            features: ['Personalized Workouts', 'Progressive Overload', 'Strength Building']
+            description: 'Fully customized workout plans with 1-on-1 accountability. We track your progress and keep you motivated every step of the way.',
+            features: ['Personalized Workouts', 'Progress Tracking', 'Ongoing Support']
         },
         {
             icon: '🥗',
             title: 'Customized Nutrition Plans',
             description: 'Evidence-based nutrition guidance to fuel your body properly and support your fitness transformation.',
             features: ['Meal Planning', 'Macro Tracking', 'Sustainable Habits']
-        },
-        {
-            icon: '📞',
-            title: 'Accountability & Support',
-            description: 'Regular check-ins, progress tracking, and ongoing support to keep you motivated and on track.',
-            features: ['Weekly Check-ins', 'Progress Tracking', '24/7 Support']
         }
     ];
 
@@ -60,8 +54,8 @@ const Services = () => {
                                             <path d="M16.6667 5L7.50004 14.1667L3.33337 10" stroke="url(#checkGradient)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                                             <defs>
                                                 <linearGradient id="checkGradient" x1="3.33337" y1="5" x2="16.6667" y2="14.1667" gradientUnits="userSpaceOnUse">
-                                                    <stop stopColor="#667eea" />
-                                                    <stop offset="1" stopColor="#764ba2" />
+                                                    <stop stopColor="#F59E0B" />
+                                                    <stop offset="1" stopColor="#D97706" />
                                                 </linearGradient>
                                             </defs>
                                         </svg>

@@ -2,10 +2,10 @@ import './About.css';
 
 const About = () => {
     const highlights = [
-        { number: '30+', label: 'Years in Fitness' },
-        { number: '500+', label: 'Lives Changed' },
-        { number: '50+', label: 'Specialty Age Group' },
-        { number: '100%', label: 'Dedication' }
+        { number: '33+', label: 'Years Experience' },
+        { number: '4th', label: 'Dan Black Belt' },
+        { number: 'ISSA', label: 'Certified Trainer' },
+        { number: '100%', label: 'Client Focus' }
     ];
 
     return (
@@ -16,20 +16,11 @@ const About = () => {
                         <div className="image-wrapper">
                             <div className="image-glow-about"></div>
                             <div className="about-image-placeholder">
-                                <svg width="100%" height="100%" viewBox="0 0 500 600" fill="none">
-                                    <rect width="500" height="600" rx="20" fill="url(#aboutGradient)" />
-                                    <defs>
-                                        <linearGradient id="aboutGradient" x1="0" y1="0" x2="500" y2="600" gradientUnits="userSpaceOnUse">
-                                            <stop stopColor="#667eea" stopOpacity="0.3" />
-                                            <stop offset="1" stopColor="#764ba2" stopOpacity="0.3" />
-                                        </linearGradient>
-                                    </defs>
-                                    <text x="50%" y="50%" textAnchor="middle" fill="white" fontSize="80" fontWeight="bold" opacity="0.5">RIK</text>
-                                </svg>
+                                <img src="/rik-headshot.png" alt="Rik Pagan Headshot" className="about-img" />
                             </div>
                             <div className="about-badge">
                                 <span className="badge-icon">⭐</span>
-                                <span>Certified Expert</span>
+                                <span>ISSA Certified Expert</span>
                             </div>
                         </div>
                     </div>
@@ -45,19 +36,15 @@ const About = () => {
 
                         <div className="about-description fade-in-up" style={{ animationDelay: '0.2s' }}>
                             <p>
-                                <strong>Rik Pagan</strong> brings over 30 years of fitness expertise, specializing in helping adults
-                                aged 50 and older achieve their best physical condition through sustainable, science-backed training methods.
+                                <strong>Hello, my name is Rik.</strong> I am a Fitness Trainer in the Palm Beach County area with over 33 years of experience specializing in resistance training, cardiovascular health, martial arts, and practical nutrition tips anyone can follow for life.
                             </p>
 
                             <p>
-                                With a deep understanding of corrective exercise, injury prevention, and strength training,
-                                Rik creates fully customized programs that address your unique needs, challenges, and goals.
+                                I have worked with all levels of fitness and health, from the very beginner to the advanced athlete. My program is a unique one-to-one style of basic martial arts with resistance training that is not only fun but your fast track to being independent in any health club or gym environment.
                             </p>
 
                             <p>
-                                His approach combines expert coaching with genuine care, ensuring you not only reach your
-                                fitness goals but maintain them for life. Whether you're recovering from an injury, building
-                                strength, or simply wanting to improve your quality of life, Rik is committed to your success.
+                                <strong>Why choose me?</strong> I am a 4th Dan Black Belt in Taekwondo (World Taekwondo Federation) and ISSA Certified. I work by appointment only to ensure my clients get 100% of my attention—no cellphones while in session!
                             </p>
                         </div>
 

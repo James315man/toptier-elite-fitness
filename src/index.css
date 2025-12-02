@@ -1,28 +1,31 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
 
 :root {
-  /* Premium Color Palette */
-  --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  --secondary-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
-  --accent-gradient: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  /* Premium Color Palette - Orange/Gold & Silver/Gray */
+  --primary-gradient: linear-gradient(135deg, #FFD700 0%, #F59E0B 100%);
+  /* Bright Gold */
+  --secondary-gradient: linear-gradient(135deg, #E2E8F0 0%, #94A3B8 100%);
+  /* Silver */
+  --accent-gradient: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+  /* Deep Gold */
   --success-gradient: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
-  
-  --primary: #667eea;
-  --primary-dark: #5568d3;
-  --secondary: #f5576c;
-  --accent: #00f2fe;
+
+  --primary: #F59E0B;
+  --primary-dark: #B45309;
+  --secondary: #94A3B8;
+  --accent: #FFD700;
   --success: #43e97b;
-  
+
   /* Neutral Colors */
-  --bg-dark: #0a0e27;
-  --bg-darker: #060913;
-  --bg-card: rgba(255, 255, 255, 0.05);
+  --bg-dark: #1a1a1a;
+  --bg-darker: #0f0f0f;
+  --bg-card: rgba(255, 255, 255, 0.03);
   --bg-card-hover: rgba(255, 255, 255, 0.08);
-  
+
   --text-primary: #ffffff;
-  --text-secondary: rgba(255, 255, 255, 0.7);
+  --text-secondary: rgba(255, 255, 255, 0.8);
   --text-muted: rgba(255, 255, 255, 0.5);
-  
+
   /* Spacing */
   --spacing-xs: 0.5rem;
   --spacing-sm: 1rem;
@@ -31,19 +34,19 @@
   --spacing-xl: 3rem;
   --spacing-2xl: 4rem;
   --spacing-3xl: 6rem;
-  
+
   /* Border Radius */
   --radius-sm: 0.5rem;
   --radius-md: 1rem;
   --radius-lg: 1.5rem;
   --radius-xl: 2rem;
-  
+
   /* Shadows */
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.1);
   --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.2);
   --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.3);
-  --shadow-glow: 0 0 40px rgba(102, 126, 234, 0.3);
-  
+  --shadow-glow: 0 0 40px rgba(245, 158, 11, 0.2);
+
   /* Transitions */
   --transition-fast: 0.2s ease;
   --transition-base: 0.3s ease;
@@ -76,16 +79,21 @@ body::before {
   left: 0;
   width: 100%;
   height: 100%;
-  background: 
-    radial-gradient(circle at 20% 50%, rgba(102, 126, 234, 0.1) 0%, transparent 50%),
-    radial-gradient(circle at 80% 80%, rgba(245, 87, 108, 0.1) 0%, transparent 50%),
-    radial-gradient(circle at 40% 20%, rgba(0, 242, 254, 0.05) 0%, transparent 50%);
+  background:
+    radial-gradient(circle at 20% 50%, rgba(245, 158, 11, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(148, 163, 184, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 40% 20%, rgba(255, 215, 0, 0.05) 0%, transparent 50%);
   pointer-events: none;
   z-index: -1;
 }
 
 /* Typography */
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: 'Outfit', sans-serif;
   font-weight: 700;
   line-height: 1.2;
@@ -149,7 +157,7 @@ p {
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.2);
   transform: translateX(-100%);
   transition: transform var(--transition-base);
 }
@@ -160,13 +168,14 @@ p {
 
 .btn-primary {
   background: var(--primary-gradient);
-  color: white;
-  box-shadow: 0 4px 20px rgba(102, 126, 234, 0.4);
+  color: #000;
+  /* Black text on gold for better contrast */
+  box-shadow: 0 4px 20px rgba(245, 158, 11, 0.3);
 }
 
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 30px rgba(102, 126, 234, 0.6);
+  box-shadow: 0 6px 30px rgba(245, 158, 11, 0.5);
 }
 
 .btn-secondary {
@@ -177,6 +186,7 @@ p {
 
 .btn-secondary:hover {
   background: var(--primary);
+  color: #000;
   transform: translateY(-2px);
 }
 
@@ -194,6 +204,7 @@ p {
   background: var(--bg-card-hover);
   transform: translateY(-5px);
   box-shadow: var(--shadow-lg);
+  border-color: rgba(245, 158, 11, 0.3);
 }
 
 /* Section */
@@ -208,6 +219,7 @@ section {
     opacity: 0;
     transform: translateY(30px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -215,18 +227,24 @@ section {
 }
 
 @keyframes float {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0);
   }
+
   50% {
     transform: translateY(-20px);
   }
 }
 
 @keyframes pulse {
-  0%, 100% {
+
+  0%,
+  100% {
     opacity: 1;
   }
+
   50% {
     opacity: 0.5;
   }
@@ -267,11 +285,11 @@ section {
   .container {
     padding: 0 var(--spacing-md);
   }
-  
+
   section {
     padding: var(--spacing-2xl) 0;
   }
-  
+
   .btn {
     padding: 0.875rem 1.5rem;
     font-size: 1rem;

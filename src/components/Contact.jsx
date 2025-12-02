@@ -69,8 +69,8 @@ const Contact = () => {
                         <div className="info-card glass-card">
                             <div className="info-icon">⏰</div>
                             <h3>Training Hours</h3>
-                            <p className="info-text">Flexible Scheduling</p>
-                            <p>Morning, afternoon & evening sessions available</p>
+                            <p className="info-text">By Appointment Only</p>
+                            <p>Please leave a voicemail - I give 100% attention to clients (No cellphones in session!)</p>
                         </div>
                     </div>
 

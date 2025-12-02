@@ -20,22 +20,22 @@ const Hero = () => {
                 <div className="hero-content">
                     <div className="hero-badge fade-in-up">
                         <span className="badge-icon">💪</span>
-                        <span>30+ Years of Fitness Excellence</span>
+                        <span>33+ Years of Hands-On Experience</span>
                     </div>
 
                     <h1 className="hero-title fade-in-up" style={{ animationDelay: '0.1s' }}>
-                        Transform Your Body,<br />
-                        <span className="gradient-text-accent">Reclaim Your Strength</span>
+                        Become The Best<br />
+                        <span className="gradient-text-accent">Version of You</span>
                     </h1>
 
                     <p className="hero-description fade-in-up" style={{ animationDelay: '0.2s' }}>
-                        Specialized fitness coaching for adults 50+. Expert guidance in corrective exercise,
-                        injury prevention, and sustainable strength training for lasting results.
+                        My program is a unique one-to-one style of basic martial arts with resistance training.
+                        It's not only fun but your fast track to being independent in any health club environment.
                     </p>
 
                     <div className="hero-cta fade-in-up" style={{ animationDelay: '0.3s' }}>
                         <a href="tel:+19549145370" className="btn btn-primary">
-                            <span>Start Your Journey</span>
+                            <span>Call Today</span>
                             <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
                                 <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                             </svg>
@@ -47,18 +47,18 @@ const Hero = () => {
 
                     <div className="hero-stats fade-in-up" style={{ animationDelay: '0.4s' }}>
                         <div className="stat-item">
-                            <div className="stat-number gradient-text">30+</div>
+                            <div className="stat-number gradient-text">33+</div>
                             <div className="stat-label">Years Experience</div>
                         </div>
                         <div className="stat-divider"></div>
                         <div className="stat-item">
-                            <div className="stat-number gradient-text-secondary">500+</div>
-                            <div className="stat-label">Clients Transformed</div>
+                            <div className="stat-number gradient-text-secondary">4th</div>
+                            <div className="stat-label">Dan Black Belt</div>
                         </div>
                         <div className="stat-divider"></div>
                         <div className="stat-item">
                             <div className="stat-number gradient-text-accent">100%</div>
-                            <div className="stat-label">Personalized Programs</div>
+                            <div className="stat-label">Attention</div>
                         </div>
                     </div>
                 </div>
@@ -67,16 +67,7 @@ const Hero = () => {
                     <div className="image-wrapper float">
                         <div className="image-glow"></div>
                         <div className="image-placeholder">
-                            <svg width="100%" height="100%" viewBox="0 0 400 500" fill="none">
-                                <rect width="400" height="500" rx="20" fill="url(#heroGradient)" />
-                                <defs>
-                                    <linearGradient id="heroGradient" x1="0" y1="0" x2="400" y2="500" gradientUnits="userSpaceOnUse">
-                                        <stop stopColor="#667eea" stopOpacity="0.3" />
-                                        <stop offset="1" stopColor="#764ba2" stopOpacity="0.3" />
-                                    </linearGradient>
-                                </defs>
-                                <text x="50%" y="50%" textAnchor="middle" fill="white" fontSize="60" fontWeight="bold" opacity="0.5">💪</text>
-                            </svg>
+                            <img src="/rik-physique.png" alt="Rik Pagan - TopTier Elite Fitness" className="hero-img" />
                         </div>
                     </div>
                 </div>

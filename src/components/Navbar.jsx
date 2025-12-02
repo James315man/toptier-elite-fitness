@@ -25,9 +25,8 @@ const Navbar = () => {
     return (
         <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
             <div className="container navbar-container">
-                <div className="navbar-logo">
-                    <span className="logo-text">TopTier</span>
-                    <span className="logo-accent">Elite Fitness</span>
+                <div className="navbar-logo" onClick={() => scrollToSection('home')}>
+                    <img src="/logo.png" alt="TopTier Elite Fitness" className="logo-image" />
                 </div>
 
                 <div className={`navbar-menu ${mobileMenuOpen ? 'active' : ''}`}>
